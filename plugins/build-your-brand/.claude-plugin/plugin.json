@@ -10,5 +10,6 @@
 	"homepage": "https://github.com/danielfreire-dev/Build-Your-Brand",
 	"repository": "https://github.com/danielfreire-dev/Build-Your-Brand",
 	"license": "Apache-2.0",
+	"privacyPolicyUrl": "https://github.com/danielfreire-dev/Build-Your-Brand/blob/main/plugins/build-your-brand/PRIVACY.md",
 	"keywords": ["branding", "brand-identity", "design-system", "design-tokens", "claude-code", "ai-skills"]
 }
