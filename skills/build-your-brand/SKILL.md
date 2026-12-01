@@ -1,9 +1,9 @@
 ---
-name: "build-a-brand"
+name: "build-your-brand"
 description: "Back-and-forth design interview that builds a brand identity tailored to the user's own business, never copied from others. Covers touchpoints, style and audience (B2B, B2C, B2M, M2M/MCP), then distinct directions, mockups (landing page, business card, slides) and a style brief. Use whenever someone wants to create or rethink how their brand looks."
 ---
 
-# Build a Brand
+# Build Your Brand
 
 Run a brand design engagement the way a senior designer would. Interview the user in rounds, recommending and pushing back, until you both share a clear picture of the brand. Then design it: propose distinct directions, refine one, show it in use on the user's own touchpoints (a landing page, a business card, a slide deck and so on), and write it up as a Brand Style Brief.
 

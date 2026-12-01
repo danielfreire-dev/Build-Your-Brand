@@ -1,6 +1,6 @@
 {
 	"$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-	"name": "build-a-brand-marketplace",
+	"name": "build-your-brand-marketplace",
 	"version": "1.0.0",
 	"description": "Senior-designer-level brand identity design skill for AI agents",
 	"owner": {
@@ -9,14 +9,14 @@
 	},
 	"plugins": [
 		{
-			"name": "build-a-brand",
+			"name": "build-your-brand",
 			"description": "Back-and-forth design interview that builds a brand identity tailored to the user's own business.",
 			"category": "design",
 			"author": {
 				"name": "Daniel Freire"
 			},
 			"source": "./",
-			"homepage": "https://github.com/danielfreire-dev/Build-a-Brand"
+			"homepage": "https://github.com/danielfreire-dev/Build-Your-Brand"
 		}
 	]
 }

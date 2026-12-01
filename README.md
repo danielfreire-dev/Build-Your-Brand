@@ -1,4 +1,4 @@
-# Build-a-Brand
+# Build-Your-Brand
 
 A senior-designer-level brand design engagement that creates a brand identity tailored to your business — never copied from other brands. Covers touchpoints, style, and audience (B2B, B2C, B2M, M2M/MCP), then distinct directions, mockups (landing page, business card, slides), and a complete Brand Style Brief with design tokens.
 
@@ -6,7 +6,7 @@ A senior-designer-level brand design engagement that creates a brand identity ta
 
 ## What It Is
 
-The **build-a-brand** skill runs a complete brand design engagement the way a senior designer would — through structured interview rounds, distinct creative directions, real mockups on your actual touchpoints, and a final Brand Style Brief with design tokens. It creates a brand that will _only_ belong to you, not a remix of competitors or category defaults.
+The **build-your-brand** skill runs a complete brand design engagement the way a senior designer would — through structured interview rounds, distinct creative directions, real mockups on your actual touchpoints, and a final Brand Style Brief with design tokens. It creates a brand that will _only_ belong to you, not a remix of competitors or category defaults.
 
 ---
 
@@ -58,7 +58,7 @@ The skill will:
 
 ## What Makes It Different from DIY or Template Approaches
 
-| Typical DIY / Template            | Build-a-Brand                                                                                  |
+| Typical DIY / Template            | Build-Your-Brand                                                                               |
 | --------------------------------- | ---------------------------------------------------------------------------------------------- |
 | Picks colors from a trend palette | Samples palette from your materials, place, product                                            |
 | Chooses "modern, clean" fonts     | Selects type for voice, touchpoints, scripts — with distinctive, less-overused starting points |
@@ -82,4 +82,4 @@ Then we'll open with **Q1 — Where will the brand live?** and go from there.
 
 ## Skill Location
 
-The skill definition lives at [`skills/build-a-brand/SKILL.md`](skills/build-a-brand/SKILL.md). Longer reference material that the agent loads only when it needs it is in [`skills/build-a-brand/references/`](skills/build-a-brand/references/): the interview [question map](skills/build-a-brand/references/question-map.md) and the [Brand Style Brief template](skills/build-a-brand/references/style-brief-template.md).
+The skill definition lives at [`skills/build-your-brand/SKILL.md`](skills/build-your-brand/SKILL.md). Longer reference material that the agent loads only when it needs it is in [`skills/build-your-brand/references/`](skills/build-your-brand/references/): the interview [question map](skills/build-your-brand/references/question-map.md) and the [Brand Style Brief template](skills/build-your-brand/references/style-brief-template.md).
