@@ -1,17 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this template, please cite it using these metadata."
-title: "Daniel Freire's /build-your-brand skill"
-type: skill
+message: "If you use this skill, please cite it using these metadata."
+title: "Build Your Brand: a Claude skill for brand identity design"
+abstract: "Back-and-forth design interview that builds a brand identity tailored to the user's own business, never copied from others. Covers touchpoints, style and audience, then distinct directions, mockups and a style brief."
+type: software
 authors:
   - family-names: "Freire"
     given-names: "Daniel"
     website: "https://daniel-freire.com"
+version: 1.0.0
 url: "https://daniel-freire.com/"
-repository-code: "https://github.com/danielfreire-dev/Build-Your-Brand/"
-license: Apache
+repository-code: "https://github.com/danielfreire-dev/Build-Your-Brand"
+license: Apache-2.0
 keywords:
-  - skill
-  - llm skill
-  - ai skill
-  - automation skill
-  - brand creation
+  - claude-code
+  - ai-skills
+  - branding
+  - brand-identity
+  - design-system
+  - design-tokens
