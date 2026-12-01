@@ -89,6 +89,12 @@ The skill will:
 
 ---
 
+## Privacy
+
+The plugin contains no code and collects nothing. Claude may ask for your name and contact details for the business-card mockup; that's optional, and placeholders are used if you decline. See the [Privacy Policy](PRIVACY.md).
+
+---
+
 ## Skill Location
 
 The skill definition lives at [`skills/build-your-brand/SKILL.md`](skills/build-your-brand/SKILL.md). Longer reference material that the agent loads only when it needs it is in [`skills/build-your-brand/references/`](skills/build-your-brand/references/): the interview [question map](skills/build-your-brand/references/question-map.md) and the [Brand Style Brief template](skills/build-your-brand/references/style-brief-template.md).
