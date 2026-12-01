@@ -82,4 +82,4 @@ Then we'll open with **Q1 — Where will the brand live?** and go from there.
 
 ## Skill Location
 
-The skill definition lives at [`skills/build-a-brand/SKILL.md`](skills/build-a-brand/SKILL.md).
+The skill definition lives at [`skills/build-a-brand/SKILL.md`](skills/build-a-brand/SKILL.md). Longer reference material that the agent loads only when it needs it is in [`skills/build-a-brand/references/`](skills/build-a-brand/references/): the interview [question map](skills/build-a-brand/references/question-map.md) and the [Brand Style Brief template](skills/build-a-brand/references/style-brief-template.md).
