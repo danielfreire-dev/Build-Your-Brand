@@ -91,4 +91,4 @@ The skill will:
 
 ## Skill Location
 
-The skill definition lives at [`skills/build-your-brand/SKILL.md`](skills/build-your-brand/SKILL.md). Longer reference material that the agent loads only when it needs it is in [`skills/build-your-brand/references/`](skills/build-your-brand/references/): the interview [question map](skills/build-your-brand/references/question-map.md) and the [Brand Style Brief template](skills/build-your-brand/references/style-brief-template.md).
+The plugin lives in [`plugins/build-your-brand/`](plugins/build-your-brand/); that folder is what the Claude directory installs. The skill definition is [`plugins/build-your-brand/skills/build-your-brand/SKILL.md`](plugins/build-your-brand/skills/build-your-brand/SKILL.md). Longer reference material that the agent loads only when it needs it is in [`plugins/build-your-brand/skills/build-your-brand/references/`](plugins/build-your-brand/skills/build-your-brand/references/): the interview [question map](plugins/build-your-brand/skills/build-your-brand/references/question-map.md) and the [Brand Style Brief template](plugins/build-your-brand/skills/build-your-brand/references/style-brief-template.md).
