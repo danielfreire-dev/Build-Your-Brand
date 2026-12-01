@@ -1,16 +1,12 @@
 {
 	"name": "build-your-brand",
+	"displayName": "Build Your Brand",
 	"version": "1.0.0",
 	"description": "Back-and-forth design interview that builds a brand identity tailored to the user's own business, never copied from others. Covers touchpoints, style, and audience, then distinct directions, mockups, and a style brief.",
 	"author": {
 		"name": "Daniel Freire",
 		"url": "https://daniel-freire.com"
 	},
-	"suggestedPrompts": [
-		"I want to build a brand for my new business. Can we start?",
-		"Help me rethink the visual identity and positioning for my developer tool.",
-		"Review my existing brand touchpoints and recommend three fresh creative directions."
-	],
 	"homepage": "https://github.com/danielfreire-dev/Build-Your-Brand",
 	"repository": "https://github.com/danielfreire-dev/Build-Your-Brand",
 	"license": "Apache-2.0",

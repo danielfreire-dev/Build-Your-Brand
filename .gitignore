@@ -4,3 +4,6 @@ Thumbs.db
 .vscode/
 .idea/
 .env
+
+# Packaged skill uploads (the plugin directory holds bundles containing archives)
+*.zip

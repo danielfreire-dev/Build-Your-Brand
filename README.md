@@ -22,11 +22,32 @@ The **build-your-brand** skill runs a complete brand design engagement the way a
 
 ---
 
+## Install
+
+In Claude Code (2.1.275 or later):
+
+```
+/plugin install build-your-brand --marketplace danielfreire-dev/Build-Your-Brand
+```
+
+On older versions, add the marketplace first, then install:
+
+```
+/plugin marketplace add danielfreire-dev/Build-Your-Brand
+/plugin install build-your-brand@build-your-brand-marketplace
+```
+
+---
+
 ## How to Use It
 
-**Just start a conversation.** Say something like:
+**Just start a conversation.** Tell Claude your brand's name (if you have one), what it does in one sentence, and whether it's new or a rebrand. For example:
 
 > "I want to build a brand for my [business/project]. It's a [one-sentence description]. Can we start?"
+
+> "Help me rethink the visual identity and positioning for my developer tool."
+
+> "Review my existing brand touchpoints and recommend three fresh creative directions."
 
 The skill will:
 
@@ -65,18 +86,6 @@ The skill will:
 | Logo = icon + name                | Logo built from name's letters, product shape, or a mark from the making process               |
 | Mockups = placeholder content     | Real copy in your voice, on your actual touchpoints, at true proportion                        |
 | One "final" PDF                   | Tokens + Brief + mockups + next steps (templates, dev handoff, trademark flag)                 |
-
----
-
-## Ready to Start?
-
-Tell me:
-
-1. **Name** (if you have one)
-2. **What it does** in one sentence
-3. **New or rebrand?**
-
-Then we'll open with **Q1 — Where will the brand live?** and go from there.
 
 ---
 
