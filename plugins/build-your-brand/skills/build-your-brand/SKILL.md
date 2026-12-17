@@ -174,7 +174,7 @@ If a multiple-choice tool is available (such as AskUserQuestion), you may use it
 
 ### Facts are your job, decisions are theirs
 
-Don't ask the user for anything you can find out yourself. If you have web search or fetch:
+Don't ask the user for anything you can find out yourself. If you can search or read public web pages:
 - **Their own presence.** Look at their website, social profiles or shared files before asking about them, and give an honest read of what is already there.
 - **Competitors.** Scan the 5–8 most visible competitors and note their colors, type, logo styles, imagery and tone. This tells you what is already taken, so the brand can avoid it.
 - **The name.** Check whether it is visibly in use in the same space. Flag what you find and make clear this is not a legal trademark clearance.
@@ -400,7 +400,7 @@ Use these as provocations, not rules. Sometimes the cliché is the right call, a
 - **Fintech / banking:** navy or electric blue, geometric sans, coins, graphs, shields, glossy 3D shapes
 - **SaaS / B2B tech:** blue-purple gradients, Inter, flat faceless people, isometric dashboards, rounded cards everywhere
 - **AI products and agents:** purple gradients, sparkle ✨ icons, glowing orbs, neural-network nodes, brains, robots
-- **Developer tools / APIs:** dark mode with neon green, terminal cursors, curly braces, hexagons
+- **Developer tools / APIs:** dark mode with neon green, blinking cursors, curly braces, hexagons
 - **Crypto / web3:** dark mode with neon, chrome 3D
 - **Wellness / beauty:** sage, sand, terracotta, thin serifs, botanical line art, arches
 - **Eco / sustainability:** green, leaves, kraft paper, globes
@@ -480,7 +480,7 @@ Mock up the 2–3 touchpoints the user starred in the opening round, or more if 
 | Signage / storefront | Fascia or sign elevation, by day and by night | scale, fabrication, illumination |
 | Email | Newsletter header and first section, light and dark mode | font fallbacks, logo inversion |
 | Merch / uniforms | Tee, tote or cap with the embroidery-safe mark | simplification at stitched sizes |
-| M2M / MCP | Directory listing card with the icon at 16, 32 and 64 px on light and dark backgrounds; a README or docs header; two sample tool definitions (name, title, description) and one error message in the brand's verbal system | legibility to models, and to the people who install it |
+| M2M / MCP | Directory listing card with the icon at 16, 32 and 64 px on light and dark backgrounds; an overview or docs header; two sample tool definitions (name, title, description) and one error message in the brand's verbal system | legibility to models, and to the people who adopt it |
 
 ### Build every mockup from one system
 
@@ -537,7 +537,7 @@ Use what the environment offers:
 - a connected design app such as Figma
 - otherwise, self-contained HTML files (web fonts from Google Fonts or Fontshare are fine)
 
-For the presentation, make a PowerPoint (.pptx) file when the user wants to edit it in PowerPoint. Otherwise use whatever slide tool is available. Fonts in a .pptx must be installed on the viewer's machine or embedded, so specify fallbacks.
+For the presentation, make a PowerPoint (.pptx) file when the user wants to edit it in PowerPoint. Otherwise use whatever slide tool is available. Fonts in a .pptx must be available on the viewer's machine or embedded, so specify fallbacks.
 
 ### Present like a designer
 
@@ -557,7 +557,7 @@ Use the template in **`references/style-brief-template.md`**: read it before you
 
 Then offer **one or two next steps** that fit the tools available:
 - mock up more touchpoints
-- export the tokens for developers
+- prepare the tokens for developers
 - build editable templates (social posts, slides, documents)
 - write a brief for a designer to refine the logo
 - draft fuller voice guidelines

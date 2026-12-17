@@ -22,23 +22,6 @@ The **build-your-brand** skill runs a complete brand design engagement the way a
 
 ---
 
-## Install
-
-In Claude Code (2.1.275 or later):
-
-```
-/plugin install build-your-brand --marketplace danielfreire-dev/Build-Your-Brand
-```
-
-On older versions, add the marketplace first, then install:
-
-```
-/plugin marketplace add danielfreire-dev/Build-Your-Brand
-/plugin install build-your-brand@build-your-brand-marketplace
-```
-
----
-
 ## How to Use It
 
 **Just start a conversation.** Tell Claude your brand's name (if you have one), what it does in one sentence, and whether it's new or a rebrand. For example:
@@ -97,4 +80,4 @@ The plugin contains no code and collects nothing. Claude may ask for your name a
 
 ## Skill Location
 
-The skill definition lives at [`skills/build-your-brand/SKILL.md`](skills/build-your-brand/SKILL.md). Longer reference material that the agent loads only when it needs it is in [`skills/build-your-brand/references/`](skills/build-your-brand/references/): the interview [question map](skills/build-your-brand/references/question-map.md) and the [Brand Style Brief template](skills/build-your-brand/references/style-brief-template.md).
+The skill definition lives in [the skill instructions](skills/build-your-brand/SKILL.md). Longer reference material that the agent reads only when it needs it is in the references folder: the interview [question map](skills/build-your-brand/references/question-map.md) and the [Brand Style Brief template](skills/build-your-brand/references/style-brief-template.md).

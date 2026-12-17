@@ -1,6 +1,6 @@
 # Brand Style Brief template
 
-Loaded from `SKILL.md` when writing the brief at the end of the engagement. Fill every section from the decision log; anything not decided goes under section 10 as an assumption or open question.
+Read from the main skill instructions when writing the brief at the end of the engagement. Fill every section from the decision log; anything not decided goes under section 10 as an assumption or open question.
 
 ```
 # <Brand> — Brand Style Brief
