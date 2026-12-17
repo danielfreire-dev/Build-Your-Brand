@@ -15,17 +15,17 @@ While running the skill, Claude may ask you for:
 - **Details about your business:** what it does, who it serves, its story, competitors and existing brand assets.
 - **Mockup content (optional):** your name, job title and contact details, so the business-card mockup uses real copy. If you'd rather not share them, Claude uses clearly marked placeholders.
 
-If Claude has web search or fetch tools in your environment, the skill may ask it to look at your public website, social profiles or files you share, to review an existing brand.
+If Claude can search or read public web pages in your workspace, the skill may ask it to look at your website, social profiles or files you share, to review an existing brand.
 
-Everything you share stays in your conversation with Claude and in files you ask Claude to create in your own environment (mockups, slides and the Brand Style Brief). How Anthropic handles your conversations is described in [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy).
+Everything you share stays in your conversation with Claude and in files you ask Claude to create in your own workspace (mockups, slides and the Brand Style Brief). How Anthropic handles your conversations is described in [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy).
 
 ## Third-party requests
 
-HTML mockups that Claude creates may load web fonts from Google Fonts or Fontshare. When you open such a mockup, your browser requests the fonts from those services, which receive standard request data such as your IP address and browser type. No interview content is sent. You can ask Claude to use system fonts to avoid this.
+HTML mockups that Claude creates may reference web fonts from Google Fonts or Fontshare. When you open such a mockup, your browser requests the fonts from those services, which receive standard request data such as your IP address and browser type. No interview content is sent. You can ask Claude to use system fonts to avoid this.
 
 ## Retention
 
-The plugin keeps nothing between conversations. Conversation retention is governed by your Claude account settings, and files Claude creates are yours to keep or delete.
+The plugin keeps nothing between conversations. Conversation retention is governed by your Claude account preferences, and files Claude creates are yours to keep or delete.
 
 ## Children
 

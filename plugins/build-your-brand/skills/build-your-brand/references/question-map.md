@@ -1,6 +1,6 @@
 # The question map
 
-Loaded from `SKILL.md` during the interview (round 2 onward) and again when refining a direction (section 7). The rules in `SKILL.md` on rounds, recommendations and the decision log still apply.
+Read from the main skill instructions during the interview (round 2 onward) and again when refining a direction (section 7). The rules in the main skill instructions on rounds, recommendations and the decision log still apply.
 
 These branches are a **map, not a script**. Follow the dependencies, skip what's already answered, and go deepest where this brand's biggest risk is. Mix your own observations and provocations into each round, not just questions.
 
@@ -21,7 +21,7 @@ What each touchpoint demands:
 - **Social:** circular avatar crop; 1:1, 4:5 and 9:16 formats; video first; safe zones. In a fast scroll a distinctive color or device beats the logo.
 - **Email:** limited font support (plan fallbacks), dark mode that inverts logos, images that may be switched off.
 - **Digital ads:** tiny sizes and a split-second glance, so people must recognize the brand without reading.
-- **Developer surfaces (docs, API reference, CLI, status pages):** a monospace pairing, ANSI terminal colors, a code-highlighting theme, a diagram style.
+- **Developer surfaces (docs, API reference, developer tools, status pages):** a monospace pairing, ANSI terminal colors, a code-highlighting theme, a diagram style.
 - **AI agents, MCP servers and connector directories:**
   - the icon and listing in directories and registries
   - the server's name, tool names and descriptions
@@ -56,7 +56,7 @@ What each touchpoint demands:
 - confirmation, password-reset and "your order has shipped" emails
 - 404, empty, loading and error states
 - video-call backgrounds, and the slide template other people will use
-- for MCP servers: error messages, empty results, first-run setup
+- for MCP servers: error messages, empty results, first-run experience
 
 Each one either carries the brand or falls back to a default. Pick the gaps worth closing and add them to the touchpoint list. Wally Olins counted behavior as part of identity, next to products, environments and communications, so how a complaint gets answered belongs here too.
 
@@ -82,7 +82,7 @@ Present the model's implications, then ask follow-ups.
 - **B2B2C / white-label / franchise.** Two audiences. Decide the brand architecture: co-branded, endorsed or invisible ("powered by"). The system must work next to partners' logos.
 - **B2M (business-to-machine).** A business sells to AI agents or automated buyers acting for people.
   - The brand must be machine-legible: the same name and description everywhere, structured data, crisp specs, predictable product and plan names.
-  - People still set up and approve the agents, so trust signals for them still matter.
+  - People still enable and approve the agents, so trust signals for them still matter.
 - **M2M (machine-to-machine), for example MCP to MCP.** Software sits on both sides: an AI agent or MCP client discovers your MCP server, decides which tool to call and reads what comes back. Other cases include agent-to-agent protocols (such as A2A agent cards), APIs and IoT. Here the brand is read by models first and humans second, and most of it is structural and verbal:
   - **Identity inside the protocol.**
     - The server's name and display title.
@@ -93,7 +93,7 @@ Present the model's implications, then ask follow-ups.
     Consistency *is* the brand: an agent keeps choosing a server whose tools behave predictably.
   - **Write for models, not as marketing.** Descriptions must be precise and specific. Brand voice shows in clarity, naming and consistency, not in adjectives.
   - **Small visual surfaces.** The icon in connector directories, registries and client UIs must read at 16–32px on both light and dark backgrounds. There is also the listing card and the sign-in or consent screen.
-  - **Human surfaces.** For the developers and admins who find, install and approve it: README, docs, registry listing, changelog, status page.
+  - **Human surfaces.** For the developers and admins who discover, adopt and approve it: overview page, docs, registry listing, release notes, status page.
   - **Status colors.** Red, amber and green already mean something in dashboards and logs, so a red brand color will fight error states.
 - **B2G / public sector.** Accessibility is mandatory. Sobriety, trust and procurement documents dominate.
 - **Nonprofit / cause.** Two audiences, donors and beneficiaries. Show beneficiaries with dignity, avoid pity-driven imagery, and make transparency visible.
@@ -231,7 +231,7 @@ Lock these while refining the chosen direction. Each gets options, a recommendat
 - **Typographic signatures** can be the brand on their own: tight all-caps, a custom ligature, oversized numerals, a serif italic set against a grotesk, one altered letter in the wordmark that echoes the product.
 
 **Shape language and graphic devices**
-- **Corner radius** is a personality setting: 0 reads precise and architectural, 4–8px friendly-professional, full pill soft and playful. Pick one and apply it everywhere: buttons, photo crops, cards, die-cuts.
+- **Corner radius** is a personality choice: 0 reads precise and architectural, 4–8px friendly-professional, full pill soft and playful. Pick one and apply it everywhere: buttons, photo crops, cards, die-cuts.
 - **Base shapes:**
   - circles: community, completeness
   - squares: stability, order
@@ -307,28 +307,15 @@ Lock these while refining the chosen direction. Each gets options, a recommendat
 
 A starting point for motion tokens in a mockup (tune the values to the lens weighting):
 
-```css
-:root {
-  --dur-sm: 150ms;
-  --dur-md: 250ms;
-  --dur-lg: 400ms;
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);    /* entering */
-  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);     /* leaving */
-  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* changing in place */
-}
-@media (prefers-reduced-motion: no-preference) {
-  .reveal { opacity: 0; transform: translateY(8px);
-            transition: opacity var(--dur-md) var(--ease-out),
-                        transform var(--dur-md) var(--ease-out); }
-  .reveal.is-in { opacity: 1; transform: none; }
-}
-```
+- **Durations:** small `150ms`, medium `250ms`, large `400ms`
+- **Easing curves:** entering `cubic-bezier(0.22, 1, 0.36, 1)`, leaving `cubic-bezier(0.55, 0, 1, 0.45)`, changing in place `cubic-bezier(0.65, 0, 0.35, 1)`
+- **Reduced motion:** wrap movement in `@media (prefers-reduced-motion: no-preference)` (for example, a reveal transitioning opacity from `0` to `1` and `translateY(8px)` to `none` using the medium duration and entering curve)
 
 **Sound** (video, apps, retail, podcasts): a 2–3 second sonic logo, UI sounds, a music mood.
 
 **Materials and finishes** (physical brands):
 - Paper: uncoated reads natural and crafted; coated reads sharp and commercial.
-- Finishes: foil, emboss and deboss, spot UV, letterpress, edge painting.
+- Finishes: foil, emboss and deboss, spot gloss, letterpress, edge painting.
 - Substrates: kraft, recycled, metal, wood, fabric.
 - A sustainability stance, kept honest.
 
